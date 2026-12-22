@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Timilehin Ezekiel Olusoga 👋
+I'm a Customer Support Specialist with over five years of experience helping customers, resolving issues and delivering positive customer experiences.
 
-<!--
-**Timtim01001/TimTim01001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Professional Focus
+- Customer Support and Customer Experience
+- Zendesk and CRM platforms
+- Ticket Management and Issue Resolution
+- Email and Live Chat Support
+- Customer Communication and Follow-ups
+- Troubleshooting and Problem Solving
 
-Here are some ideas to get you started:
+### Interests
+I'm interested in how technology, automation and well-designed support systems can improve customer experiences and make service delivery more efficient.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+Exploring technology-driven customer support, billing support processes and digital customer experience solutions.
+
+**Let's connect and make customer experiences better.**
